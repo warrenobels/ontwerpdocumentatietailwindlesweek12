@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ontwerpdocumentatie</title>
+
+  <!-- TAILWIND -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root { --main:#0B2E33; }
+  </style>
+</head>
+
+<body class="font-sans text-[var(--main)] bg-gray-50">
+
+<!-- NAV -->
+<nav class="sticky top-0 z-50 bg-white shadow-md border-b border-gray-200">
+  <div class="max-w-7xl mx-auto px-8 py-5">
+    <ul class="relative flex items-center text-lg font-medium">
+
+      <!-- GECENTREERDE LINKS -->
+      <div class="absolute left-1/2 -translate-x-1/2 flex gap-16">
+        <li><a href="#start" class="hover:underline">Start</a></li>
+        <li><a href="#links" class="hover:underline">Pagina’s</a></li>
+      </div>
+
+      <!-- CONTACT HELEMAAL RECHTS -->
+      <li class="ml-auto relative">
+        <details>
+          <summary class="cursor-pointer hover:underline list-none">
+            Contact
+          </summary>
+
+          <form
+            action="mailto:warrenobels@gmail.com"
+            method="POST"
+            enctype="text/plain"
+            class="absolute right-0 mt-4 w-72 bg-white border border-gray-200 rounded-xl shadow-lg p-4 space-y-3 text-sm"
+          >
+            <input
+              type="email"
+              name="email"
+              placeholder="Jouw e-mailadres"
+              required
+              class="w-full border border-gray-300 rounded px-3 py-2"
+            >
+
+            <textarea
+              name="message"
+              placeholder="Opmerking"
+              rows="4"
+              required
+              class="w-full border border-gray-300 rounded px-3 py-2"
+            ></textarea>
+
+            <button
+              type="submit"
+              class="w-full bg-[var(--main)] text-white py-2 rounded-full font-semibold"
+            >
+              Verstuur
+            </button>
+          </form>
+        </details>
+      </li>
+
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header id="start" class="bg-white py-24">
+  <div class="max-w-7xl mx-auto px-8 grid md:grid-cols-2 gap-20 items-center">
+
+    <div>
+      <h1 class="text-6xl font-bold mb-6"
+          style="font-family:'Playfair Display', serif;">
+        Ontwerpdocumentatie
+      </h1>
+
+      <h2 class="text-2xl text-gray-600 italic mb-8">
+        Lost in Tra(i)nslation
+      </h2>
+
+      <p class="text-lg leading-[1.8] text-gray-700 mb-10">
+        Welkom op deze pagina die over mijn ontwerpdocumentatie gaat waarin de verschillende fases,
+        veranderingen en verbeteringen zijn vastgelegd. Hierboven is een overzicht zichtbaar met de 
+        aanpassingen bij elke week, ook is er een pagina beschikbaar over de ontwikkeling van de interactieve app in Figma. Daarnaast is er nog een pagina beschikbaar die over kleuren en typografische keuzes gaat.
+        Klik op een onderdeel om verder te gaan.
+      </p>
+
+      <!-- PRIMAIRE LINKS -->
+      <div class="flex flex-wrap gap-6 mb-8" id="links">
+        <a href="#overzicht"
+           class="px-8 py-4 bg-[var(--main)] text-white rounded-full font-semibold">
+          Weken
+        </a>
+
+        <a href="2526_PRTT_NobelsWarre_Figm15december kopie.pdf.zip"
+           download
+           class="px-16 py-4 border border-[var(--main)] rounded-full font-semibold">
+          Download ontwerpdocumentatie (PDF)
+        </a>
+      </div>
+    </div>
+
+    <div class="hidden md:block">
+      <img src="images/lost in trein.png"
+           alt=""
+           class="rounded-xl shadow-lg w-full h-[380px] object-cover">
+    </div>
+
+  </div>
+</header>
+
+<!-- OVERZICHT -->
+<section id="overzicht" class="py-24">
+  <div class="max-w-7xl mx-auto px-8">
+
+    <h2 class="text-3xl font-bold text-center mb-16"
+        style="font-family:'Playfair Display', serif;">
+      Overzicht pagina’s
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-12">
+
+      <a href="Week 1.html" class="p-8 bg-white rounded-xl shadow hover:shadow-lg">
+        <h3 class="font-semibold text-xl">Week 1</h3>
+        <p class="text-gray-600 mt-2">Start van Prototyping Tools</p>
+      </a>
+
+      <a href="Week 2.html" class="p-8 bg-white rounded-xl shadow hover:shadow-lg">
+        <h3 class="font-semibold text-xl">Week 2</h3>
+        <p class="text-gray-600 mt-2">Low-fidelity prototypes</p>
+      </a>
+
+      <a href="Week 3.html" class="p-8 bg-white rounded-xl shadow hover:shadow-lg">
+        <h3 class="font-semibold text-xl">Week 3</h3>
+        <p class="text-gray-600 mt-2">Low-fi verbeteringen</p>
+      </a>
+
+      <a href="Week 4.html" class="p-8 bg-white rounded-xl shadow hover:shadow-lg">
+        <h3 class="font-semibold text-xl">Week 4</h3>
+        <p class="text-gray-600 mt-2">Midi-prototypes</p>
+      </a>
+
+      <a href="Week 5.html" class="p-8 bg-white rounded-xl shadow hover:shadow-lg">
+        <h3 class="font-semibold text-xl">Week 5</h3>
+        <p class="text-gray-600 mt-2">Feedback & verbeteringen</p>
+      </a>
+
+      <a href="Figma.html" class="p-8 bg-white rounded-xl shadow hover:shadow-lg">
+        <h3 class="font-semibold text-xl">Figma</h3>
+        <p class="text-gray-600 mt-2">Interactieve app</p>
+      </a>
+
+      <a href="Kleuren en typografie.html" class="p-8 bg-white rounded-xl shadow hover:shadow-lg">
+        <h3 class="font-semibold text-xl">Kleuren & typografie</h3>
+        <p class="text-gray-600 mt-2">Visuele keuzes</p>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-white py-12 text-center text-sm text-gray-500">
+  <hr class="border-gray-300 w-3/4 mx-auto mb-4">
+  © 2025 – Warre Nobels – Groep 2 – Lost in Tra(i)nslation
+
+  <div class="mt-2">
+    <a href="https://github.com/warrenobels/tailwindupdatenobelsw"
+       class="underline hover:text-gray-600 text-gray-400">
+      Ontwerpdocumentatie Github
+    </a>
+  </div>
+</footer>
+
+</body>
+</html>

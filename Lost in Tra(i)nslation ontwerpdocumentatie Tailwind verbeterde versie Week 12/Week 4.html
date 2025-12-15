@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 4</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- GOOGLE FONT VOOR TITELS -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --main: #0B2E33;
+    --accent: #4E6569; 
+  }
+</style>
+</head>
+
+<body class="font-sans text-[var(--main)] bg-white">
+
+  <!-- NAV – subtiel zoals Week 1-3 -->
+  <nav class="bg-white border-b border-gray-200 shadow-sm">
+    <ul class="flex justify-center gap-8 py-4 text-lg font-medium">
+      <li><a href="index.html" class="hover:text-[var(--main)]">Home</a></li>
+      <li><a href="Week 1.html" class="hover:text-[var(--main)]">Week 1</a></li>
+      <li><a href="Week 2.html" class="hover:text-[var(--main)]">Week 2</a></li>
+      <li><a href="Week 3.html" class="hover:text-[var(--main)]">Week 3</a></li>
+      <li><a href="Week 4.html" class="text-[var(--accent)] font-semibold hover:text-[var(--main)]">Week 4</a></li>
+      <li><a href="Week 5.html" class="hover:text-[var(--main)]">Week 5</a></li>
+      <li><a href="Figma.html" class="hover:text-[var(--main)]">Figma</a></li>
+      <li><a href="Kleuren en typografie.html" class="hover:text-[var(--main)]">Kleuren & typografie</a></li>
+    </ul>
+  </nav>
+
+  <!-- HEADER -->
+  <header class="mt-12 text-center px-20">
+    <h1
+      class="text-5xl font-bold mb-3 tracking-wide"
+      style="font-family: 'Playfair Display', serif;"
+    >
+      Week 4
+    </h1>
+    <p class="text-xl text-[var(--accent)] italic tracking-wide">
+      Vertalen naar Midi-prototypes
+    </p>
+  </header>
+
+  <!-- MAIN -->
+  <main class="max-w-7xl mx-auto mt-16 px-20">
+
+    <!-- Blok 1: Overzichtsscherm -->
+    <section class="grid md:grid-cols-2 gap-20 items-start mb-20">
+      <div>
+        <h2
+          class="text-2xl font-bold mb-4 uppercase tracking-wide"
+          style="font-family: 'Playfair Display', serif;"
+        >
+          Overzichtsscherm
+        </h2>
+
+        <p class="leading-[1.8] text-lg mb-3">
+          <strong>
+            Tijdens deze lesweek kregen we de opdracht om onze low-fi prototypes
+            te vertalen naar midi-prototypes.
+          </strong>
+          Hiervoor hebben we Figma gebruikt.
+          Ik focuste hierbij vooral op
+          <em>een logische ordening van alle onderdelen</em>
+          van het scherm.
+        </p>
+
+        <p class="leading-[1.8] text-lg mb-3">
+          Ik voerde enkele kleine aanpassingen door, zoals het aanpassen van
+          lijnen in het oorspronkelijke raster en het
+          <em>zo logisch mogelijk toepassen van kleuren</em>,
+          zonder dat het geheel te druk werd.
+          Na enkele dagen heb ik de schermen opnieuw geëvalueerd
+          en nog verdere verbeteringen aangebracht.
+        </p>
+
+        <p class="leading-[1.8] text-lg">
+          Zo heb ik onderaan het overzichtsscherm een extra strook toegevoegd
+          waarop updates, nieuwe informatie en wijzigingen kunnen verschijnen.
+          Daarnaast heb ik ook het
+          <strong>logo van Eurostar toegevoegd</strong>
+          als visuele verfijning.
+        </p>
+      </div>
+
+      <img src="images/Les 4.png" alt="Overzichtsscherm" class="rounded shadow max-h-72 w-full object-contain">
+    </section>
+
+    <!-- Blok 2: Perronscherm -->
+    <section class="grid md:grid-cols-2 gap-20 items-start mb-20">
+      <div>
+        <h2
+          class="text-2xl font-bold mb-4 uppercase tracking-wide"
+          style="font-family: 'Playfair Display', serif;"
+        >
+          Perronscherm
+        </h2>
+
+        <p class="leading-[1.8] text-lg mb-3">
+          Ook bij dit scherm heb ik gelijkaardige aanpassingen doorgevoerd
+          als bij het overzichtsscherm, waaronder
+          <em>logische ordening en consistent kleurgebruik</em>.
+          Daarnaast heb ik het perronnummer toegevoegd
+          in de rechterbovenhoek,
+          wat extra duidelijkheid biedt voor reizigers.
+        </p>
+
+        <p class="leading-[1.8] text-lg">
+          Tot slot heb ik de eindbestemming bovenaan het scherm
+          <strong>in een groter lettertype geplaatst</strong>,
+          zodat dit cruciale element meteen de aandacht trekt.
+        </p>
+      </div>
+
+      <img src="images/Les 4 2.png" alt="Perronscherm" class="rounded shadow max-h-72 w-full object-contain">
+    </section>
+
+    <!-- Blok 3: Wagonscherm -->
+    <section class="grid md:grid-cols-2 gap-20 items-start mb-20">
+      <div>
+        <h2
+          class="text-2xl font-bold mb-4 uppercase tracking-wide"
+          style="font-family: 'Playfair Display', serif;"
+        >
+          Wagonscherm
+        </h2>
+
+        <p class="leading-[1.8] text-lg mb-3">
+          Bij het wagonscherm heb ik de tussenliggende stations toegevoegd
+          waar de trein zal stoppen.
+          De namen van de stations en het eindstation
+          worden weergegeven in de taal of talen
+          van de begin- en eindbestemming.
+          Bij meerdere talen wisselt het scherm
+          ongeveer elke 15 seconden.
+        </p>
+
+        <p class="leading-[1.8] text-lg">
+          Daarnaast heb ik de silhouette van de trein verfijnd:
+          waar deze eerst een blokvorm had,
+          is dit nu een
+          <em>meer herkenbare en gedetailleerde weergave</em>.
+          Tot slot heb ik de grote legende onderaan verwijderd,
+          omdat de symbolen op zich
+          <strong>voldoende herkenbaar zijn</strong>
+          voor de meeste reizigers.
+        </p>
+      </div>
+
+      <img src="images/Les 4 3.png" alt="Wagonscherm" class="rounded shadow max-h-72 w-full object-contain">
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="text-center mt-[200px] text-[16px]">
+    <hr class="border border-[var(--main)] w-[80%] mx-auto my-[40px]">
+    &copy; 2025 – Warre Nobels – Groep 2 – Lost in Tra(i)nslation
+  </footer>
+
+  <!-- EXTRA WERKENDE LINK -->
+  <div class="text-center text-sm text-gray-400 mt-4 mb-8">
+    <a href="https://github.com/warrenobels/tailwindupdatenobelsw" class="underline hover:text-gray-600">
+      Ontwerpdocumentatie Github
+    </a>
+  </div>
+
+</body>
+</html>
